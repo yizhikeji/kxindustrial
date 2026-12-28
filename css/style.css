@@ -1,0 +1,106 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Microsoft YaHei", Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 头部 */
+.site-header {
+  background: #1a2a3a;
+  color: #fff;
+  padding: 14px 0;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 15px;
+}
+nav a.active {
+  color: #e67e22;
+  border-bottom: 2px solid #e67e22;
+  padding-bottom: 4px;
+}
+
+/* 页面横幅 */
+.page-banner {
+  background: #f4f6f8;
+  padding: 48px 20px;
+  text-align: center;
+}
+.page-banner h1 { font-size: 30px; margin-bottom: 8px; }
+.page-banner p { color: #666; }
+
+/* 分类区块 */
+.category-block {
+  padding: 40px 0;
+  border-bottom: 1px solid #eee;
+}
+.category-block:last-child { border-bottom: none; }
+.category-block h2 { font-size: 24px; margin-bottom: 8px; }
+.category-desc {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.category-image {
+  width: 100%;
+  max-width: 900px;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+/* 首页特色卡片 */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 40px 0;
+}
+.feature-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  background: #fff;
+}
+.feature-card h3 { font-size: 18px; margin-bottom: 8px; }
+.feature-card p { font-size: 14px; color: #666; }
+
+/* 联系信息 */
+.contact-box {
+  padding: 40px 0;
+}
+.contact-box p { margin-bottom: 10px; font-size: 16px; }
+.contact-box a { color: #e67e22; }
+
+/* 页脚 */
+.site-footer {
+  background: #1a2a3a;
+  color: #aaa;
+  text-align: center;
+  padding: 24px 0;
+  font-size: 14px;
+  margin-top: 40px;
+}
